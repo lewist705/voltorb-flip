@@ -1,0 +1,24 @@
+voltorb flip basics
+
+5x5 grid
+level system for difficulty (8 levels)
+-level 1: 6 voltorbs
+-level 2: 7 voltorbs
+-level 3: 8 voltorbs
+-level 4: 8 voltorbs
+-level 5: 10 voltorbs
+-level 6: 10 voltorbs
+-level 7: 10 voltorbs
+-level 8: 10 voltorbs
+patterns get more intricate as levels rise
+
+marking system for squares
+point system
+only need to get 2's and 3's to win
+
+coding grid:
+
+each cell randomly assigned a number
+comprised of 0, 1, 2 and 3
+0 = voltorb
+
